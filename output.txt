@@ -1,0 +1,7 @@
+{"message":"OTP sent","loginSessionId":"ajgng8"}
+
+{"message":"OTP verified","sessionId":"ajgng8"}
+
+{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InB1Z3B0YTI2MDFAZ21haWwuY29tIiwic2Vzc2lvbklkIjoiYWpnbmc4IiwiaWF0IjoxNzcwODc5MjAwLCJleHAiOjE3NzA4ODAxMDB9.p3jQ05oXfFJnOZqxFE_LSwumfRidrRBN1UFfghIqZJE","expires_in":900}
+
+{"message":"Access granted","user":{"email":"pugpta2601@gmail.com","sessionId":"ajgng8","iat":1770879200,"exp":1770880100},"success_flag":"FLAG-cHVncHRhMjYwMUBnbWFpbC5jb21fQ09NUExFVEVEX0FTU0lHTk1FTlQ="}
